@@ -47,7 +47,7 @@
     "devDependencies": {
         "@rollup/plugin-json": "^6.1.0",
         "ava": "^8.0.1",
-        "rollup": "^4.52.5",
+        "rollup": "^5.0.4",
         "typescript": "^7.0.2"
     }
 }
